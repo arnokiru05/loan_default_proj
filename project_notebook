@@ -1,0 +1,19 @@
+## Modeling
+
+### Data Preparation
+- Converted boolean encoded columns to 0/1.
+- Original balance: [e.g., 80% non-default, 20% default].
+- Applied SMOTE, resulting in 50% non-default, 50% default.
+- Used 45% subset to resolve MemoryError.
+
+### Final Model
+- Model: Logistic Regression (C=0.01, max_iter=1000).
+- Features: Top 25 from Random Forest [int_rate, fico_range_low, dti, grade_B, ...].
+- Test Performance: Accuracy 0.8136, Recall 0.74 for defaults.
+- Cross-validation: Mean Recall 0.72, Mean Accuracy [X].
+- Insight: Stable performance with reduced features; recall slightly below full model (0.77).
+- Saved: final_loan_default_model.pkl, final_scaler.pkl, top_features.txt.
+
+### Conclusion
+- Achieved reliable default prediction with interpretable model.
+- Next: Test on new data or explore Gradient Boosting for higher recall.

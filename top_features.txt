@@ -1,0 +1,25 @@
+int_rate
+term_ 60 months
+dti
+loan_amnt
+open_acc
+pub_rec
+delinq_2yrs
+purpose_educational
+home_ownership_NONE
+purpose_renewable_energy
+home_ownership_OTHER
+revol_bal
+annual_inc
+purpose_wedding
+total_acc
+purpose_house
+purpose_vacation
+purpose_moving
+purpose_small_business
+purpose_medical
+emp_length_9 years
+emp_length_8 years
+emp_length_7 years
+fico_range_low
+emp_length_6 years
