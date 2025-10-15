@@ -1,0 +1,24 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IPython Notebook
+.ipynb_checkpoints
+.ipyndb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Data and Logs
+*.log
